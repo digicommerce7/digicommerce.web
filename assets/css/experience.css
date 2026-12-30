@@ -1,0 +1,26 @@
+.wall{position:relative;overflow:hidden;min-height:92svh;display:grid;place-items:center;padding:4rem var(--gap);background:radial-gradient(60% 55% at 50% 45%,#05377C,#021A3D 70%,#010d20);perspective:900px}
+.field3d{position:absolute;inset:0;transform-style:preserve-3d}.field3d span{position:absolute;left:var(--x);top:var(--y);translate:-30% 0;white-space:nowrap;font-weight:800;letter-spacing:-.03em;line-height:1;transform:translateZ(var(--z));opacity:.35;animation:fly 24s linear var(--d) infinite;text-shadow:0 1px 0 #05377C,0 3px 0 #04306c,0 12px 30px #0008}
+.field3d .w0{font-size:clamp(1.6rem,5vw,5rem);color:#fff}.field3d .w1{font-size:clamp(1.1rem,3vw,3rem);color:#01A1FF}.field3d .w2{font-size:clamp(.9rem,2vw,1.8rem);color:#8FD4FF;font-weight:600}
+@keyframes fly{0%{transform:translateZ(-900px);opacity:0}15%{opacity:.25}75%{opacity:.6}100%{transform:translateZ(420px);opacity:0}}
+.wall.off span{animation-play-state:paused}.wall-copy{position:relative;text-align:center;max-width:60rem;padding:3rem 1rem;background:radial-gradient(closest-side,#021A3Df2 45%,#021A3Dcc 70%,transparent)}.wall-copy h1{font-size:clamp(2.4rem,7vw,6rem);margin-inline:auto}.wall-copy .lead{margin-inline:auto}
+.proc .lead{max-width:56ch}.pr-tabs{display:flex;justify-content:space-between;gap:.75rem;overflow-x:auto;position:relative;margin:var(--space-4) 0;padding:6px}
+.pr-tabs button{position:relative;flex:0 0 52px;height:52px;border-radius:50%;border:2px solid #ffffff55;background:#021A3D;color:#fff;font:700 .9rem var(--font);cursor:pointer}.pr-tabs button[aria-selected=true]{background:#01A1FF;border-color:#01A1FF;color:#021A3D;box-shadow:0 0 0 5px #01A1FF44}
+.pr-tabs:not(:empty){background:linear-gradient(#ffffff33,#ffffff33) center/100% 2px no-repeat}
+.panels{list-style:none;display:grid;gap:var(--space-4)}.panels .panel{background:linear-gradient(140deg,#05377C,#05377C55);border-radius:1.5rem;padding:clamp(1.25rem,5vw,4rem);min-width:0}
+.panels h3{font-size:clamp(1.8rem,5vw,4rem);line-height:1.05;margin:.5rem 0 1rem;overflow-wrap:anywhere}.panels .panel>p{max-width:60ch}.num{color:#8FD4FF;font-weight:700}.deliver{margin-top:var(--space-4);font-size:1.15rem}.deliver strong{display:block;color:#8FD4FF;font-size:.85rem}
+.ready .panels{gap:0;touch-action:pan-y}.ready .panels .panel{grid-area:1/1;visibility:hidden;opacity:0;translate:2rem 0;transition:opacity .4s,translate .4s}.ready .panels .panel.on{visibility:visible;opacity:1;translate:0 0}
+.pr-ctl:not([hidden]){display:flex;align-items:center;gap:1rem;margin-top:var(--space-3)}.pr-ctl button:disabled{opacity:.4;cursor:default}.pr-ctl .bar{flex:1;height:3px;background:#ffffff33}.pr-ctl i{display:block;height:100%;background:#01A1FF;transform-origin:left;transform:scaleX(var(--p,.125));transition:transform .4s}
+@media(max-width:700px){.field3d span:nth-child(n+10){display:none}.wall-copy{padding-inline:0}}
+@media(prefers-reduced-motion:reduce){.field3d span{animation:none}.ready .panels .panel,.pr-ctl i{transition:none}}
+.wall-copy{z-index:1;background:radial-gradient(closest-side,#021A3D 62%,#021A3Dee 78%,transparent)}@keyframes fly{0%{transform:translateZ(-900px);opacity:0}15%{opacity:.2}75%{opacity:.5}100%{transform:translateZ(420px);opacity:0}}
+.proc{overflow:hidden}
+.panels p{max-width:60ch}
+
+/* Project artwork is 2:1 and is never cropped or stretched. */
+img[src*="images/projects/"],svg.proj{display:block;width:100%;height:auto;aspect-ratio:2/1;object-fit:cover;object-position:center}
+.work svg.proj{border-radius:2px;margin-bottom:var(--space-2);transition:transform .6s var(--ease)}.work li:hover svg.proj{transform:translateY(-.5rem)}
+.pf-shot svg.proj{transition:transform .6s var(--ease)}.pf-card a:hover svg.proj{transform:scale(1.03)}
+.pr-gallery figure{aspect-ratio:2/1}.pr-gallery :is(img,svg.proj){height:100%}
+.pr-gallery .crop1 svg.proj{transform:scale(1.35);transform-origin:25% 35%}.pr-gallery .crop2 svg.proj{transform:scale(1.35);transform-origin:75% 65%}
+.sv-collage>:first-child{width:80%}.sv-collage>*+*{width:70%;margin:-18% 0 0 auto;border:6px solid var(--deep)}
+@media(prefers-reduced-motion:reduce){.work li:hover svg.proj,.pf-card a:hover svg.proj{transform:none}}

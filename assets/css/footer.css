@@ -1,0 +1,79 @@
+/* Pasted from the "This footer section" project's Home footer, scoped under .vfoot so it never touches other sections. */
+.vfoot{
+  --vf-bg:#020F26; --vf-line:rgba(255,255,255,.08); --vf-line-2:rgba(255,255,255,.16);
+  --vf-ink:#f3f4f6; --vf-muted:#a9b6cc; --vf-dim:#a9b6cc; --vf-accent-2:#7cc4ff;
+  --vf-pad:clamp(20px,4vw,56px); --vf-ease:cubic-bezier(.2,.7,.2,1);
+  position:relative;overflow:hidden;border-top:1px solid var(--vf-line);color:var(--vf-ink);
+  font:400 15px/1.5 Montserrat,system-ui,sans-serif;-webkit-font-smoothing:antialiased;
+  background:radial-gradient(120% 80% at 70% 110%, rgba(1,161,255,.22), transparent 60%), var(--vf-bg);
+  display:flex;flex-direction:column;
+}
+.vfoot *{box-sizing:border-box;margin:0;padding:0}
+.vfoot a{color:inherit;text-decoration:none}
+.vfoot a:focus-visible{outline:2px solid var(--vf-accent-2);outline-offset:3px;border-radius:6px}
+.vfoot::after{content:"";position:absolute;inset:0;z-index:0;pointer-events:none;
+  background:linear-gradient(to top,#020F26 0%,#020F26f2 14%,#020F26cc 30%,#020F2680 44%,#020F2633 56%,#020F2600 66%)}
+.vfoot-bg{position:absolute;inset:0;z-index:0;pointer-events:none;opacity:.42;mix-blend-mode:screen;
+  -webkit-mask:linear-gradient(180deg,rgba(0,0,0,.45),#000 70%);mask:linear-gradient(180deg,rgba(0,0,0,.45),#000 70%)}
+.vfoot-wrap{position:relative;z-index:1;max-width:1360px;width:100%;margin:0 auto;padding:0 var(--vf-pad);flex:1;display:flex;flex-direction:column}
+
+/* top row */
+.vfoot-top{display:grid;grid-template-columns:1.3fr 2fr;gap:48px;padding-top:clamp(64px,10vw,140px);padding-bottom:clamp(40px,5vw,64px)}
+.vfoot-brand{display:inline-flex;align-items:center;gap:10px;font-weight:600;font-size:17px;letter-spacing:-.01em}
+.vfoot-pitch{margin-top:22px;color:#b9bdc7;max-width:44ch;text-wrap:pretty;font-size:17px;line-height:1.55}
+.vfoot-social{display:flex;gap:28px;margin-top:40px;list-style:none}
+.vfoot-social a{font-size:16px;color:#b9bdc7;transition:color .2s;display:inline-block;padding:4px 0}
+.vfoot-cols{display:grid;grid-template-columns:1fr 1.25fr 1fr;gap:24px}
+.vfoot-cols ul{list-style:none;display:grid;gap:14px;align-content:start}
+.vfoot-cols a{font-size:17px;color:#c4c7cf;background:linear-gradient(currentColor,currentColor) 0 100%/0 1px no-repeat;
+  padding-bottom:2px;transition:color .2s,background-size .3s var(--vf-ease)}
+@media (hover:hover) and (pointer:fine){
+  .vfoot-social a:hover{color:var(--vf-ink)}
+  .vfoot-cols a:hover{color:var(--vf-ink);background-size:100% 1px}
+  .vfoot-bottom a:hover{color:var(--vf-ink)}
+}
+
+/* wordmark stage */
+.vfoot-stage{position:relative;margin-top:auto;aspect-ratio:1360/240}
+.vfoot-stage::before{content:"";position:absolute;inset:-14% -2% 0;pointer-events:none;
+  background:radial-gradient(circle,rgba(255,255,255,.13) 1px,transparent 1.4px) 0 0/14px 14px;
+  -webkit-mask:linear-gradient(180deg,transparent,#000 24%,#000 62%,transparent),linear-gradient(90deg,transparent,#000 14%,#000 86%,transparent);
+  -webkit-mask-composite:source-in;
+  mask:linear-gradient(180deg,transparent,#000 24%,#000 62%,transparent),linear-gradient(90deg,transparent,#000 14%,#000 86%,transparent);
+  mask-composite:intersect}
+.vfoot-stage canvas{position:absolute;inset:0;width:100%;height:100%;display:block}
+.vfoot-guides{position:absolute;inset:0;pointer-events:none}
+.vfoot-guides .h{position:absolute;left:0;right:0;top:6%;height:1px;background:rgba(255,255,255,.1)}
+.vfoot-guides .tick{position:absolute;width:6px;height:6px;border-radius:50%;background:var(--vf-ink);transform:translate(-50%,-50%)}
+.vfoot-guides .lbl{position:absolute;font:400 11px/1 Montserrat,system-ui,sans-serif;color:var(--vf-muted)}
+
+.vfoot-bottom{display:flex;justify-content:space-between;align-items:center;gap:16px;padding:20px 0 28px;border-top:1px solid var(--vf-line);
+  font-size:12px;color:var(--vf-dim)}
+.vfoot-bottom nav{display:flex;gap:20px}
+.vfoot-bottom a{display:inline-block;padding:4px 0}
+
+@media (max-width:900px){ .vfoot-top{grid-template-columns:1fr;gap:40px} }
+@media (max-width:560px){
+  .vfoot-cols{grid-template-columns:1fr 1fr;row-gap:36px}
+  .vfoot-bottom{flex-direction:column;align-items:flex-start}
+  .vfoot-guides .lbl{display:none}
+  .vfoot-stage{margin-top:64px}
+}
+
+  opacity:0;transform:translateY(14px);filter:blur(4px);
+  transition:opacity .8s var(--vf-ease),transform .8s var(--vf-ease),filter .8s var(--vf-ease)}
+  opacity:1;transform:none;filter:none}
+.vfoot.in .vfoot-pitch{transition-delay:.08s}.vfoot.in .vfoot-social{transition-delay:.16s}
+.vfoot.in .vfoot-cols ul:nth-child(1) li{transition-delay:.1s}.vfoot.in .vfoot-cols ul:nth-child(2) li{transition-delay:.18s}
+.vfoot.in .vfoot-cols ul:nth-child(3) li{transition-delay:.26s}.vfoot.in .vfoot-bottom{transition-delay:1.6s}
+
+@media (prefers-reduced-motion:reduce){.vfoot *{animation:none!important;transition:none!important}}
+.vfoot-brand img{width:220px;height:auto}.vfoot-mail{display:block;font-size:clamp(1rem,3.6vw,3rem);font-weight:300;padding:24px 0;margin-bottom:40px;border-block:1px solid var(--vf-line);overflow-wrap:anywhere}
+.vfoot h2{font-size:13px;color:#01A1FF;letter-spacing:0;line-height:2}.vfoot-cta{display:inline-block;margin-top:28px;padding:14px 26px;background:#fff;color:#05377C!important;font-weight:700}
+.vfoot-social{flex-wrap:wrap}.vfoot-stage .host{position:absolute;inset:0}.vfoot-bg .host{position:absolute;inset:0}
+.vfoot-word{position:absolute;inset:0;display:grid;place-items:center;font-weight:800;font-size:min(9.5vw,128px);white-space:nowrap;color:#ffffff30}.vfoot-stage.on .vfoot-word{display:none}
+
+/* Static footer finish: no canvas, WebGL or loops. */
+.vfoot-bg{background:radial-gradient(45% 55% at 68% 8%,#01A1FF2e,transparent 70%),radial-gradient(60% 45% at 20% 100%,#05377Ccc,transparent 70%)}
+.vfoot-stage{display:grid;place-items:center;aspect-ratio:auto;padding:clamp(2rem,5vw,4.5rem) 0;background:radial-gradient(#01A1FF33 1px,transparent 1.5px) 0 0/14px 14px}
+.vfoot-word{position:static;font-size:min(8.6vw,128px);line-height:1;letter-spacing:-.035em;color:transparent;background:linear-gradient(#fff 25%,#8FD4FF 60%,#01A1FF66);-webkit-background-clip:text;background-clip:text}
