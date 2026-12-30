@@ -1,0 +1,187 @@
+{
+ "disclosure": "Showcase projects created by DIGI Commerce to demonstrate our approach. The brands are fictional.",
+ "items": [
+  {
+   "name": "Sehra Home",
+   "slug": "sehra-home",
+   "service": "Website Development",
+   "summary": "Homeware store concept",
+   "image": "assets/images/projects/sehra-home.svg",
+   "headline": "A calmer way to shop for the home.",
+   "overview": "A storefront concept for a homeware brand built around fewer, considered objects.",
+   "objective": "Let shoppers browse by room without the clutter of a typical catalogue.",
+   "approach": [
+    "Generous photography and a warm neutral palette.",
+    "Navigation organised around rooms and stories.",
+    "One clear shopping action per screen."
+   ],
+   "value": "A store that feels unhurried and makes products easy to compare.",
+   "also": "content",
+   "colours": [
+    "#EDE7DE",
+    "#FDFBF8",
+    "#3B342D",
+    "#9C7A5B"
+   ],
+   "gallery": [
+    "assets/images/projects/sehra-home.svg"
+   ]
+  },
+  {
+   "name": "Chai Junction",
+   "slug": "chai-junction",
+   "service": "Social Media Marketing",
+   "summary": "Caf\u00e9 launch concept",
+   "image": "assets/images/projects/chai-junction.svg",
+   "headline": "Kettle\u2019s on. Come in.",
+   "overview": "A launch campaign concept for a neighbourhood caf\u00e9.",
+   "objective": "Give people a reason to notice the opening and visit.",
+   "approach": [
+    "A warm, conversational voice.",
+    "Chai and food photography that reads at phone size.",
+    "A short sequence from teaser to opening week."
+   ],
+   "value": "A recognisable launch that sounds like the place itself.",
+   "also": "content",
+   "colours": [
+    "#F0E6DA",
+    "#FDFBF8",
+    "#3B342D",
+    "#B9653B"
+   ],
+   "gallery": [
+    "assets/images/projects/chai-junction.svg"
+   ]
+  },
+  {
+   "name": "Verdant Skin",
+   "slug": "verdant-skin",
+   "service": "Content Creation",
+   "summary": "Skincare content concept",
+   "image": "assets/images/projects/verdant-skin.svg",
+   "headline": "Skin, simply.",
+   "overview": "A content system concept for a skincare label.",
+   "objective": "Explain products plainly and keep every post part of one family.",
+   "approach": [
+    "A modular grid of product, colour and statement.",
+    "Quiet greens and plenty of space.",
+    "Short copy without cosmetic promises."
+   ],
+   "value": "A feed that is easy to extend and easy to recognise.",
+   "also": "management",
+   "colours": [
+    "#E9EDE4",
+    "#FDFBF8",
+    "#2F4234",
+    "#7E9575"
+   ],
+   "gallery": [
+    "assets/images/projects/verdant-skin.svg"
+   ]
+  },
+  {
+   "name": "Kora Threads",
+   "slug": "kora-threads",
+   "service": "Social Media Management",
+   "summary": "Clothing label concept",
+   "image": "assets/images/projects/kora-threads.svg",
+   "headline": "A wardrobe with a rhythm.",
+   "overview": "A social management concept for a clothing label.",
+   "objective": "Turn irregular posting into a planned, consistent presence.",
+   "approach": [
+    "A calendar that balances product and story.",
+    "An approval step before anything goes out.",
+    "A fixed palette across the profile grid."
+   ],
+   "value": "A team can see what is coming and keep the brand consistent.",
+   "also": "content",
+   "colours": [
+    "#ECE5DE",
+    "#FDFBF8",
+    "#3B342D",
+    "#8E5B47"
+   ],
+   "gallery": [
+    "assets/images/projects/kora-threads.svg"
+   ]
+  },
+  {
+   "name": "Northpeak Travel",
+   "slug": "northpeak-travel",
+   "service": "SEO",
+   "summary": "Travel search concept",
+   "image": "assets/images/projects/northpeak-travel.svg",
+   "headline": "Answers before the journey.",
+   "overview": "A search content concept for a travel planner.",
+   "objective": "Meet the questions people ask while planning a northern trip.",
+   "approach": [
+    "Pages organised by route and question.",
+    "Descriptive titles and internal links.",
+    "Practical guides ahead of sales copy."
+   ],
+   "value": "Helpful pages that give travellers and search engines a clear structure.",
+   "also": "web",
+   "colours": [
+    "#E3EDF0",
+    "#FDFBF8",
+    "#153B4B",
+    "#2F6E86"
+   ],
+   "gallery": [
+    "assets/images/projects/northpeak-travel.svg"
+   ]
+  },
+  {
+   "name": "Ledgerly",
+   "slug": "ledgerly",
+   "service": "Website Development",
+   "summary": "Software website concept",
+   "image": "assets/images/projects/ledgerly.svg",
+   "headline": "Software that reads clearly.",
+   "overview": "A website concept for a bookkeeping product.",
+   "objective": "Show what the software does before asking anyone to sign up.",
+   "approach": [
+    "Product screens placed beside plain explanations.",
+    "A structured layout for invoices, expenses and reports.",
+    "A confident navy and blue interface."
+   ],
+   "value": "Visitors can understand the product and decide whether it suits them.",
+   "also": "seo",
+   "colours": [
+    "#E4EBF2",
+    "#FDFBF8",
+    "#17324F",
+    "#3D7FC1"
+   ],
+   "gallery": [
+    "assets/images/projects/ledgerly.svg"
+   ]
+  },
+  {
+   "name": "Orchard Box",
+   "slug": "orchard-box",
+   "service": "Social Media Marketing",
+   "summary": "Fruit delivery concept",
+   "image": "assets/images/projects/orchard-box.svg",
+   "headline": "Picked today. At your door.",
+   "overview": "A campaign concept for a fruit box delivery brand.",
+   "objective": "Make ordering a seasonal box feel simple and fresh.",
+   "approach": [
+    "Fresh produce photography on a warm ground.",
+    "Two-line headlines made for short attention.",
+    "A direct order action on every creative."
+   ],
+   "value": "A campaign that communicates the offer at a glance.",
+   "also": "management",
+   "colours": [
+    "#F1ECD9",
+    "#FDFBF8",
+    "#2F4A25",
+    "#4F7A3A"
+   ],
+   "gallery": [
+    "assets/images/projects/orchard-box.svg"
+   ]
+  }
+ ]
+}

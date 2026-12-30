@@ -1,0 +1,77 @@
+[
+ {
+  "file": "index.html",
+  "nav": "",
+  "title": "Digital Agency in Faisalabad",
+  "h": "Digital Growth. Real Business Momentum.",
+  "desc": "DIGI Commerce is a Faisalabad digital agency for social media, SEO, websites and content, serving Pakistan and international businesses."
+ },
+ {
+  "file": "about/index.html",
+  "nav": "About",
+  "title": "About",
+  "h": "About DIGI Commerce",
+  "desc": "About DIGI Commerce, a digital agency founded in 2022 in Faisalabad."
+ },
+ {
+  "file": "services/index.html",
+  "nav": "Services",
+  "title": "Services",
+  "h": "Services",
+  "desc": "The five DIGI Commerce services: social media marketing and management, SEO, web development and content."
+ },
+ {
+  "file": "work/index.html",
+  "nav": "Work",
+  "title": "Work",
+  "h": "Work",
+  "desc": "Showcase projects from DIGI Commerce, created for fictional brands."
+ },
+ {
+  "file": "contact/index.html",
+  "nav": "Contact",
+  "title": "Contact",
+  "h": "Contact",
+  "desc": "Contact DIGI Commerce by WhatsApp, phone or email."
+ },
+ {
+  "file": "services/social-media-marketing/index.html",
+  "nav": "",
+  "title": "Social Media Marketing in Faisalabad",
+  "h": "Campaigns with somewhere to go.",
+  "desc": "Social media campaigns planned around your business goal, from audience and creative to review.",
+  "service": "marketing"
+ },
+ {
+  "file": "services/social-media-management/index.html",
+  "nav": "",
+  "title": "Social Media Management",
+  "h": "Show up like you mean it.",
+  "desc": "Planning, publishing and community replies that keep your brand consistent across social platforms.",
+  "service": "management"
+ },
+ {
+  "file": "services/seo/index.html",
+  "nav": "",
+  "title": "SEO Services",
+  "h": "Be found when it matters.",
+  "desc": "Technical, on-page and content work that helps customers find your business in search.",
+  "service": "seo"
+ },
+ {
+  "file": "services/website-development/index.html",
+  "nav": "",
+  "title": "Website Development",
+  "h": "Built to be used.",
+  "desc": "Fast, responsive, maintainable websites designed around what your customers need to do.",
+  "service": "web"
+ },
+ {
+  "file": "services/content-creation/index.html",
+  "nav": "",
+  "title": "Content Creation",
+  "h": "Give people something worth seeing.",
+  "desc": "Copy, graphics and video ideas shaped for your brand and each platform.",
+  "service": "content"
+ }
+]

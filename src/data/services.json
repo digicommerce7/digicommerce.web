@@ -1,0 +1,42 @@
+[
+ {
+  "name": "Social Media Marketing",
+  "slug": "marketing",
+  "desc": "Paid and organic campaigns planned around what your business needs to sell.",
+  "icon": "M4 26V14l20-9v30l-20-9zM28 14q7 6 0 12",
+  "key": "marketing",
+  "url": "social-media-marketing"
+ },
+ {
+  "name": "Social Media Management",
+  "slug": "management",
+  "desc": "Planning, publishing and community replies that keep your brand consistent.",
+  "icon": "M5 7h30v28H5zM5 15h30M13 3v8M27 3v8M11 24h6M23 24h6",
+  "key": "management",
+  "url": "social-media-management"
+ },
+ {
+  "name": "SEO",
+  "slug": "seo",
+  "desc": "Technical, on-page and content work that helps customers find you in search.",
+  "icon": "M17 4a13 13 0 1 0 .1 0M27 27l10 10M11 19l5-5 3 3 5-6",
+  "key": "seo",
+  "url": "seo"
+ },
+ {
+  "name": "Website Development",
+  "slug": "web",
+  "desc": "Fast, responsive websites built to be clear and easy to maintain.",
+  "icon": "M3 6h34v28H3zM3 13h34M15 19l-6 5 6 5M25 19l6 5-6 5",
+  "key": "web",
+  "url": "website-development"
+ },
+ {
+  "name": "Content Creation",
+  "slug": "content",
+  "desc": "Copy, graphics and video ideas shaped for your brand and each platform.",
+  "icon": "M6 34l3-10L27 6l7 7-18 18zM22 11l7 7",
+  "key": "content",
+  "url": "content-creation"
+ }
+]

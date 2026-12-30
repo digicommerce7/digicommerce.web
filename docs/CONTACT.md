@@ -1,0 +1,2 @@
+# Enabling direct form submission
+Set `formEndpoint` in `src/data/site.json` to an HTTPS URL that accepts a multipart POST (fields: name, email, phone, service, message), returns 2xx only when delivery succeeds, and allows cross-origin requests if on another domain. Options: a free-tier form service, or a Cloudflare Pages Function with an email provider. Keep API keys in the server's secrets, never in this site. The endpoint needs its own spam protection; the honeypot here is client-side only. Rebuild, then send a real test enquiry.

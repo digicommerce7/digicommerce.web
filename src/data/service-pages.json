@@ -1,0 +1,362 @@
+{
+ "marketing": {
+  "slug": "social-media-marketing",
+  "anim": "traffic",
+  "img": [
+   "chai-junction",
+   "orchard-box"
+  ],
+  "rel": [
+   "content",
+   "management"
+  ],
+  "title": "Social Media Marketing in Faisalabad",
+  "meta": "Social media campaigns planned around your business goal, from audience and creative to review.",
+  "h": "Campaigns with somewhere to go.",
+  "intro": "Put your offer in front of the people it is meant for.",
+  "about": "Social media marketing uses paid and organic campaigns to reach a defined audience. We start with what you need to sell or be known for, then choose the platforms and messages to match.",
+  "inc": [
+   [
+    "Campaign planning",
+    "A goal, an audience and a clear message before anything runs."
+   ],
+   [
+    "Ad creative",
+    "Visual and copy options made for each format."
+   ],
+   [
+    "Audience targeting",
+    "Sensible audiences to test and narrow down."
+   ],
+   [
+    "Reporting",
+    "A plain summary of what ran and what we would change."
+   ]
+  ],
+  "steps": [
+   [
+    "Brief",
+    "Your goal, offer and budget."
+   ],
+   [
+    "Plan",
+    "Audience, platforms and messages."
+   ],
+   [
+    "Launch",
+    "Creative is approved, then published."
+   ],
+   [
+    "Refine",
+    "We review responses and adjust."
+   ]
+  ],
+  "ben": [
+   "Spend is tied to a stated goal.",
+   "You learn which messages your audience responds to.",
+   "One team handles the idea and the execution."
+  ],
+  "faq": [
+   [
+    "Do you guarantee sales or followers?",
+    "No. Results depend on your offer, budget, market and platform, so we do not promise numbers."
+   ],
+   [
+    "Is ad spend included?",
+    "Ad budget is a separate matter from our work. We agree both with you before anything runs."
+   ],
+   [
+    "Which platform should we use?",
+    "The one your customers use. We discuss this before planning."
+   ]
+  ]
+ },
+ "management": {
+  "slug": "social-media-management",
+  "anim": "planet",
+  "img": [
+   "kora-threads",
+   "chai-junction"
+  ],
+  "rel": [
+   "content",
+   "marketing"
+  ],
+  "title": "Social Media Management",
+  "meta": "Planning, publishing and community replies that keep your brand consistent across social platforms.",
+  "h": "Show up like you mean it.",
+  "intro": "A steady, recognisable presence without running it all yourself.",
+  "about": "Social media management is the everyday work of planning, publishing and responding. We agree the voice and the approval steps with you, then keep your profiles active and consistent.",
+  "inc": [
+   [
+    "Content calendar",
+    "Posts planned ahead so you can see what is coming."
+   ],
+   [
+    "Publishing",
+    "Approved posts scheduled and published."
+   ],
+   [
+    "Community replies",
+    "Comments and messages answered using agreed guidance."
+   ],
+   [
+    "Profile care",
+    "Bios, highlights and details kept current."
+   ]
+  ],
+  "steps": [
+   [
+    "Set the voice",
+    "Tone, topics and approvals."
+   ],
+   [
+    "Plan",
+    "A calendar for you to review."
+   ],
+   [
+    "Publish",
+    "Posts go out as agreed."
+   ],
+   [
+    "Review",
+    "We look at what to keep or change."
+   ]
+  ],
+  "ben": [
+   "Your pages look like one brand.",
+   "Customers find current information.",
+   "You keep approval without carrying the daily work."
+  ],
+  "faq": [
+   [
+    "Do we approve posts first?",
+    "Yes. We agree an approval step so nothing surprises you."
+   ],
+   [
+    "Will you answer customer messages?",
+    "We can, using answers agreed with you. Questions we cannot answer come to you."
+   ],
+   [
+    "How often will you post?",
+    "We agree a rhythm that suits your business and material."
+   ]
+  ]
+ },
+ "seo": {
+  "slug": "seo",
+  "anim": "terrain",
+  "img": [
+   "northpeak-travel",
+   "ledgerly"
+  ],
+  "rel": [
+   "web",
+   "content"
+  ],
+  "title": "SEO Services",
+  "meta": "Technical, on-page and content work that helps customers find your business in search.",
+  "h": "Be found when it matters.",
+  "intro": "Make your site easier for search engines and people to understand.",
+  "about": "Search engine optimisation improves how your website is read and ranked. We look at its technical health, the words your customers use and the pages that should answer them.",
+  "inc": [
+   [
+    "Technical review",
+    "Indexing, speed, structure and mobile issues."
+   ],
+   [
+    "Keyword research",
+    "The phrases your customers are likely to search."
+   ],
+   [
+    "On-page work",
+    "Titles, headings, internal links and copy."
+   ],
+   [
+    "Content plan",
+    "Topics worth writing about, in priority order."
+   ]
+  ],
+  "steps": [
+   [
+    "Audit",
+    "Where the site stands now."
+   ],
+   [
+    "Prioritise",
+    "Fix what matters first."
+   ],
+   [
+    "Improve",
+    "Technical and page changes."
+   ],
+   [
+    "Monitor",
+    "Track movement and adjust."
+   ]
+  ],
+  "ben": [
+   "Visitors arrive already looking for what you offer.",
+   "A clearer site helps people as well as search engines.",
+   "Good pages keep working after they are published."
+  ],
+  "faq": [
+   [
+    "Can you promise a first-page ranking?",
+    "No. Search engines control rankings and nobody can honestly guarantee a position."
+   ],
+   [
+    "How long does SEO take?",
+    "It is usually gradual, often months, and depends on your site and competition."
+   ],
+   [
+    "Do you need access to our site?",
+    "Usually, to make changes and read search data. We agree access first."
+   ]
+  ]
+ },
+ "web": {
+  "slug": "website-development",
+  "anim": "tornado",
+  "img": [
+   "sehra-home",
+   "ledgerly"
+  ],
+  "rel": [
+   "seo",
+   "content"
+  ],
+  "title": "Website Development",
+  "meta": "Fast, responsive, maintainable websites designed around what your customers need to do.",
+  "h": "Built to be used.",
+  "intro": "A website that is clear on every screen and easy to look after.",
+  "about": "Website development turns your business needs into pages people can use. We plan the structure first, design around real content, then build and test it.",
+  "inc": [
+   [
+    "Structure",
+    "Pages and journeys mapped before design."
+   ],
+   [
+    "Design",
+    "A look that fits your brand."
+   ],
+   [
+    "Responsive build",
+    "Layouts for phones, tablets and desktops."
+   ],
+   [
+    "Launch support",
+    "Testing and help going live."
+   ]
+  ],
+  "steps": [
+   [
+    "Discover",
+    "Goals, audience and content."
+   ],
+   [
+    "Design",
+    "Layouts for your feedback."
+   ],
+   [
+    "Build",
+    "Development and testing."
+   ],
+   [
+    "Launch",
+    "Publish and hand over."
+   ]
+  ],
+  "ben": [
+   "Customers can find answers and contact you.",
+   "A tidy build is easier to update.",
+   "Your brand has a home you control."
+  ],
+  "faq": [
+   [
+    "Do you provide hosting and a domain?",
+    "These are arranged per project. We confirm who owns and pays for them before starting."
+   ],
+   [
+    "Can you redesign our current site?",
+    "Yes, we can review it and discuss what to keep."
+   ],
+   [
+    "Will it work on phones?",
+    "Yes. Responsive layout is part of the build."
+   ]
+  ]
+ },
+ "content": {
+  "slug": "content-creation",
+  "anim": "helix",
+  "img": [
+   "verdant-skin",
+   "orchard-box"
+  ],
+  "rel": [
+   "management",
+   "marketing"
+  ],
+  "title": "Content Creation",
+  "meta": "Copy, graphics and video ideas shaped for your brand and each platform.",
+  "h": "Give people something worth seeing.",
+  "intro": "Words and visuals that sound and look like your business.",
+  "about": "Content creation covers the material your channels run on. We learn your product and voice, then shape copy, graphics and video ideas for where they will be seen.",
+  "inc": [
+   [
+    "Copywriting",
+    "Captions, headlines and page copy."
+   ],
+   [
+    "Graphic design",
+    "Posts and campaign artwork."
+   ],
+   [
+    "Video concepts",
+    "Short-form ideas, scripts and storyboards."
+   ],
+   [
+    "Brand consistency",
+    "A shared visual and verbal direction."
+   ]
+  ],
+  "steps": [
+   [
+    "Listen",
+    "Product, audience and voice."
+   ],
+   [
+    "Concept",
+    "Directions to choose from."
+   ],
+   [
+    "Produce",
+    "Drafts for your review."
+   ],
+   [
+    "Deliver",
+    "Final files, ready to use."
+   ]
+  ],
+  "ben": [
+   "Your channels have material that fits together.",
+   "Products are explained clearly.",
+   "Approved ideas can be adapted across platforms."
+  ],
+  "faq": [
+   [
+    "Do you film or photograph products?",
+    "Tell us what you need. We confirm production arrangements before agreeing to them."
+   ],
+   [
+    "Can we supply our own photos?",
+    "Yes, and we can design around them."
+   ],
+   [
+    "Can we ask for changes?",
+    "Yes. We agree the review rounds at the start."
+   ]
+  ]
+ }
+}

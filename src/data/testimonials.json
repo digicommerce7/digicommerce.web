@@ -1,0 +1,62 @@
+{
+ "visible": true,
+ "note": "Illustrative testimonials written for our concept brands. They are not reviews from real customers.",
+ "items": [
+  {
+   "brand": "Sehra Home",
+   "category": "Furniture & Home",
+   "name": "Hamza Tariq",
+   "position": "Founder, Sehra Home",
+   "location": "Lahore",
+   "quote": "Our old site felt slow and didn't show our furniture properly. The new storefront looks clean, loads fast on mobile, and customers now place custom orders directly without calling us ten times."
+  },
+  {
+   "brand": "Chai Junction",
+   "category": "Food & Beverage",
+   "name": "Ayesha Siddiqui",
+   "position": "Co-Owner, Chai Junction",
+   "location": "Karachi",
+   "quote": "Our weekend footfall jumped within a month of launching the ad campaigns. Clear communication, no fluff, and every rupee spent actually brought people into the café."
+  },
+  {
+   "brand": "Verdant Skin",
+   "category": "Skincare & Beauty",
+   "name": "Zainab Malik",
+   "position": "Creative Director, Verdant Skin",
+   "location": "Islamabad",
+   "quote": "The product photography and short-form reels completely elevated our Instagram page. Our engagement doubled and customers finally trust the brand enough to buy on their first visit."
+  },
+  {
+   "brand": "Kora Threads",
+   "category": "Fashion & Clothing",
+   "name": "Bilal Ahmed",
+   "position": "Owner, Kora Threads",
+   "location": "Faisalabad",
+   "quote": "Managing our social media used to eat up my entire day. Now our feed stays consistent during every lawn and winter drop, and DMs turn into confirmed orders much faster."
+  },
+  {
+   "brand": "Northpeak Travel",
+   "category": "Travel & Tourism",
+   "name": "Salman Raza",
+   "position": "Managing Partner, Northpeak Travel",
+   "location": "Islamabad",
+   "quote": "We stopped relying only on word of mouth after fixing our Google rankings. We're now getting steady inquiries for Hunza and Skardu group tours straight from search."
+  },
+  {
+   "brand": "Ledgerly",
+   "category": "Finance & Accounting",
+   "name": "Usman Qureshi",
+   "position": "Co-Founder, Ledgerly",
+   "location": "Lahore",
+   "quote": "We needed a website that looked sharp and explained our software simply for local SMEs. They delivered on time and built a layout that actually converts visitors into demo bookings."
+  },
+  {
+   "brand": "Orchard Box",
+   "category": "Online Store / E-commerce",
+   "name": "Farhan Cheema",
+   "position": "Founder, Orchard Box",
+   "location": "Multan",
+   "quote": "Our checkout drop-offs were hurting sales every season. The updated Meta ads and store tweaks brought our cost per order down and made our mango and citrus boxes sell out early."
+  }
+ ]
+}

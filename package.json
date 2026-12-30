@@ -1,0 +1,13 @@
+{
+ "private": true,
+ "scripts": {
+  "build:anim": "esbuild src/animations/entry.tsx --bundle --splitting --format=esm --minify --jsx=automatic --define:process.env.NODE_ENV=\"production\" --alias:react=preact/compat --alias:react-dom=preact/compat --alias:react-dom/client=preact/compat/client --alias:react/jsx-runtime=preact/jsx-runtime --alias:framer=./src/animations/framer-stub.ts --outdir=assets/js/anim",
+  "build": "node build.mjs"
+ },
+ "devDependencies": {
+  "esbuild": "0.24.0",
+  "three": "0.170.0",
+  "framer-motion": "11.11.17",
+  "preact": "10.24.3"
+ }
+}
